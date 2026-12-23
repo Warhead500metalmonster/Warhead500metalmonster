@@ -38,6 +38,7 @@
 
 - **Mystic Abyss II** — a real-time 3D dungeon crawler built in **Godot**, the sequel to my browser game [*Aethelgard: The Mystic Abyss*](https://github.com/WulfaW/mystic-abyss). Inspired by King's Field, Diablo and Oblivion.
 - [**Mystic Abyss III**](https://github.com/Warhead500metalmonster/mystic-abyss-iii) — a demo of a Turkish open-world RPG in **Unity 6**, with the look of the PS1 and Daggerfall.
+- [**PPSSPP + Steam**](https://github.com/Warhead500metalmonster/ppsspp-steam-public) — play PSP ad hoc multiplayer with your Steam friends, without port forwarding or a VPN. An unofficial fork of [PPSSPP](https://github.com/hrydgard/ppsspp) by Henrik Rydgård and contributors, in C++.
 - [**discord-tts-bot**](https://github.com/Warhead500metalmonster/discord-tts-bot) — a Python text-to-speech bot for Discord.
 - Running and modding a **Project Zomboid** dedicated server for my friends.
 
