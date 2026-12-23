@@ -1,25 +1,50 @@
 <h1 align="center">Hey, I'm Anıl 👋</h1>
-<h3 align="center">Hobby coder — building dungeons, bots, servers and a better Remote Play</h3>
+<h3 align="center">Hobby coder — maker of <a href="https://ancalog.com">Ancalog</a> and <a href="https://github.com/Warhead500metalmonster/ps-stream">Steadcast</a></h3>
 
 ---
+
+## ⭐ Featured
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://ancalog.com"><img src="assets/ancalog.png" width="100%" alt="Ancalog"></a></td>
+    <td width="50%"><a href="https://github.com/Warhead500metalmonster/ps-stream"><img src="assets/steadcast.png" width="100%" alt="Steadcast"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Your diary for everything you play, watch and listen to.</b><br><br>
+      📚 Log, rate and review games, movies, shows, anime and music<br>
+      📥 Bring your history from Steam, PlayStation, Xbox, Letterboxd, MyAnimeList, Spotify and more<br>
+      👥 Follow friends, chat, make lists, join events and earn badges<br>
+      🌍 English and Turkish, installable on phones<br><br>
+      <sub>Next.js · Supabase · IGDB · TMDB · AniList · Apple Music · Deezer</sub>
+    </td>
+    <td valign="top">
+      <b>PS5 Remote Play for Windows, built for weak Wi-Fi.</b><br><br>
+      🎧 Hear the game on your PC while you play on the TV<br>
+      ✨ AI upscaling and up to 4x frames<br>
+      🎮 DualSense adaptive triggers and stick drift correction<br>
+      💬 Easy to stream to Discord<br><br>
+      <sub>C · chiaki-ng · Direct3D 11 · FFmpeg · SDL2 · formerly PS Stream</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://ancalog.com"><b>🌐 Open ancalog.com</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/ancalog">About & feedback</a></td>
+    <td align="center"><a href="https://github.com/Warhead500metalmonster/ps-stream/releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/ps-stream">Source</a></td>
+  </tr>
+</table>
+
+### 🎮 Also working on
+
+- **Mystic Abyss II** — a real-time 3D dungeon crawler built in **Godot**, the sequel to my browser game [*Aethelgard: The Mystic Abyss*](https://github.com/WulfaW/mystic-abyss). Inspired by King's Field, Diablo and Oblivion.
+- [**Mystic Abyss III**](https://github.com/Warhead500metalmonster/mystic-abyss-iii) — a demo of a Turkish open-world RPG in **Unity 6**, with the look of the PS1 and Daggerfall.
+- [**discord-tts-bot**](https://github.com/Warhead500metalmonster/discord-tts-bot) — a Python text-to-speech bot for Discord.
+- Running and modding a **Project Zomboid** dedicated server for my friends.
 
 ### 🤝 How I build
 
 - **Non-profit, always.** Everything here is free. No ads, no paid tiers, no tracking. I make these for myself, my friends and anyone who finds them useful. Most of my projects are open source; Ancalog's code is private.
 - **Built with AI, checked by people.** I write my projects together with AI coding assistants. I decide what gets built, test it on real hardware and real networks, and read what goes in. The AI helps me move faster and learn more, and wherever the source is public, anyone can see exactly what it does.
-
-### 🎮 What I'm working on
-
-<p align="center">
-  <a href="https://github.com/Warhead500metalmonster/ps-stream"><img src="https://raw.githubusercontent.com/Warhead500metalmonster/ps-stream/main/docs/hero.png" width="100%" alt="Steadcast: PS5 Remote Play for Windows, built for weak Wi-Fi"></a>
-</p>
-
-- [**Ancalog**](https://ancalog.com) — a diary and community for games, movies, TV shows, anime and music. Log, rate and review what you play, watch and listen to, and bring your whole history from Steam, PlayStation, Xbox, Backloggd, Letterboxd, MyAnimeList and Spotify. Make lists, follow friends, chat, talk on the forum and join "all together" events with special badges. In English and Turkish, free and ad-free, installable on phones. Built with Next.js + Supabase, with data from IGDB, TMDB, AniList, Apple Music and Deezer. ([about & feedback](https://github.com/Warhead500metalmonster/ancalog))
-- [**Steadcast**](https://github.com/Warhead500metalmonster/ps-stream) (formerly PS Stream) — PS5 Remote Play for Windows, built for weak Wi-Fi. Hear your game on the PC while you play on the TV, stream it to Discord, or play right there with AI upscaling, up to 4x frames, the DualSense's adaptive triggers and stick drift correction. Built in C on top of chiaki-ng. **Version 2.0 is out!** ([download](https://github.com/Warhead500metalmonster/ps-stream/releases/latest))
-- **Mystic Abyss II** — a real-time 3D dungeon crawler built in **Godot**, the sequel to my browser game [*Aethelgard: The Mystic Abyss*](https://github.com/WulfaW/mystic-abyss). Inspired by King's Field, Diablo and Oblivion.
-- [**Mystic Abyss III**](https://github.com/Warhead500metalmonster/mystic-abyss-iii) — a demo of a Turkish open-world RPG in **Unity 6**, with the look of the PS1 and Daggerfall.
-- [**discord-tts-bot**](https://github.com/Warhead500metalmonster/discord-tts-bot) — a Python text-to-speech bot for Discord.
-- Running and modding a **Project Zomboid** dedicated server for my friends.
 
 ### 🛠️ Tech I use
 
