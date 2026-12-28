@@ -1,5 +1,5 @@
 <h1 align="center">Hey, I'm Anıl 👋</h1>
-<h3 align="center">Hobby coder — maker of <a href="https://ancalog.com">Ancalog</a> and <a href="https://github.com/Warhead500metalmonster/ps-stream">Steadcast</a></h3>
+<h3 align="center">Hobby coder — maker of <a href="https://ancalog.com">Ancalog</a>, <a href="https://github.com/Warhead500metalmonster/ps-stream">Steadcast</a> and <a href="https://github.com/Warhead500metalmonster/RiffRelay">RiffRelay</a></h3>
 
 ---
 
@@ -31,6 +31,20 @@
   <tr>
     <td align="center"><a href="https://ancalog.com"><b>🌐 Open ancalog.com</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/ancalog">About & feedback</a></td>
     <td align="center"><a href="https://github.com/Warhead500metalmonster/ps-stream/releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/ps-stream">Source</a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Warhead500metalmonster/RiffRelay"><img src="assets/riffrelay.png" width="100%" alt="RiffRelay"></a><br><br>
+      <a href="https://github.com/Warhead500metalmonster/RiffRelay/releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/RiffRelay">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Your Sonicake Pocket Master, live on your PC and in Discord.</b><br><br>
+      🎸 Play through your headphones while friends listen on Discord<br>
+      🔁 Looper that locks to the beat, with drum patterns to jam over<br>
+      🎯 Tuner, song slow-down and a speed trainer<br>
+      🌍 English and Turkish, updates itself<br><br>
+      <sub>C# · WPF · WASAPI · NAudio · unofficial, not affiliated with Sonicake</sub>
+    </td>
   </tr>
 </table>
 
