@@ -33,11 +33,11 @@
     <td align="center"><a href="https://github.com/Warhead500metalmonster/ps-stream/releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/ps-stream">Source</a></td>
   </tr>
   <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Warhead500metalmonster/RiffRelay"><img src="assets/riffrelay.png" width="100%" alt="RiffRelay"></a><br><br>
-      <a href="https://github.com/Warhead500metalmonster/RiffRelay/releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/RiffRelay">Source</a>
-    </td>
-    <td width="50%" valign="top">
+    <td width="50%"><a href="https://github.com/Warhead500metalmonster/RiffRelay"><img src="assets/riffrelay.png" width="100%" alt="RiffRelay"></a></td>
+    <td width="50%"><a href="https://github.com/Warhead500metalmonster/swat4-online"><img src="assets/swat4online.png" width="100%" alt="SWAT 4 Online"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">
       <b>Your Sonicake Pocket Master, live on your PC and in Discord.</b><br><br>
       🎸 Play through your headphones while friends listen on Discord<br>
       🔁 Looper that locks to the beat, with drum patterns to jam over<br>
@@ -45,6 +45,18 @@
       🌍 English and Turkish, updates itself<br><br>
       <sub>C# · WPF · WASAPI · NAudio · unofficial, not affiliated with Sonicake</sub>
     </td>
+    <td valign="top">
+      <b>SWAT 4 with your Steam friends, on a modern PC.</b><br><br>
+      🚓 Open a room, friends join from a list: no VPN, no port forwarding<br>
+      👥 Co-op for up to 10 players<br>
+      🖥️ Proper widescreen, readable text at 4K, borderless window<br>
+      🔄 Updates itself, removes cleanly<br><br>
+      <sub>C# · C · Steamworks · Direct3D 9 · unofficial, game not included</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Warhead500metalmonster/RiffRelay/releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/RiffRelay">Source</a></td>
+    <td align="center"><a href="https://github.com/Warhead500metalmonster/swat4-online/releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/swat4-online">Source</a></td>
   </tr>
 </table>
 
