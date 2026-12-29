@@ -1,5 +1,5 @@
 <h1 align="center">Hey, I'm Anıl 👋</h1>
-<h3 align="center">Hobby coder — maker of <a href="https://ancalog.com">Ancalog</a>, <a href="https://github.com/Warhead500metalmonster/ps-stream">Steadcast</a> and <a href="https://github.com/Warhead500metalmonster/RiffRelay">RiffRelay</a></h3>
+<h3 align="center">Hobby coder — creator of <a href="https://ancalog.com">Ancalog</a>, <a href="https://github.com/Warhead500metalmonster/ps-stream">Steadcast</a> and <a href="https://github.com/Warhead500metalmonster/RiffRelay">RiffRelay</a></h3>
 
 ---
 
