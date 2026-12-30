@@ -86,6 +86,12 @@
 - **Non-profit, always.** Everything here is free. No ads, no paid tiers, no tracking. I make these for myself, my friends and anyone who finds them useful. Most of my projects are open source; Ancalog's code is private.
 - **Built with AI, checked by people.** I write my projects together with AI coding assistants. I decide what gets built, test it on real hardware and real networks, and read what goes in. The AI helps me move faster and learn more, and wherever the source is public, anyone can see exactly what it does.
 
+### ⚖️ Legal
+
+- My projects are **unofficial and independent**. They aren't affiliated with or endorsed by Sony, Valve, Discord, Sonicake or anyone else whose products they work with. Names and trademarks belong to their owners.
+- **No games are included** in the projects that work with games. You need your own copy.
+- Each project's page has its own **license, privacy notes and credits**. Everything comes without warranty.
+
 ### 🛠️ Tech I use
 
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
