@@ -58,13 +58,26 @@
     <td align="center"><a href="https://github.com/Warhead500metalmonster/RiffRelay/releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/RiffRelay">Source</a></td>
     <td align="center"><a href="https://github.com/Warhead500metalmonster/swat4-online/releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/swat4-online">Source</a></td>
   </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Warhead500metalmonster/ppsspp-steam-public"><img src="assets/ppsspp-steam.png" width="100%" alt="PPSSPP + Steam"></a></td>
+    <td valign="top" rowspan="2">
+      <b>PSP multiplayer with your Steam friends, as if you sat next to each other.</b><br><br>
+      🎮 Host a game, invite a friend from the list and play<br>
+      🌐 No VPN, no port forwarding<br>
+      📶 Made for real connections, with ping and packet loss shown<br>
+      🔄 Updates itself<br><br>
+      <sub>C++ · Steamworks · unofficial fork of <a href="https://github.com/hrydgard/ppsspp">PPSSPP</a> by Henrik Rydgård and contributors · in development, games not included</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/Warhead500metalmonster/ppsspp-steam-public/releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/Warhead500metalmonster/ppsspp-steam-public">Source</a></td>
+  </tr>
 </table>
 
 ### 🎮 Also working on
 
 - **Mystic Abyss II** — a real-time 3D dungeon crawler built in **Godot**, the sequel to my browser game [*Aethelgard: The Mystic Abyss*](https://github.com/WulfaW/mystic-abyss). Inspired by King's Field, Diablo and Oblivion.
 - [**Mystic Abyss III**](https://github.com/Warhead500metalmonster/mystic-abyss-iii) — a demo of a Turkish open-world RPG in **Unity 6**, with the look of the PS1 and Daggerfall.
-- [**PPSSPP + Steam**](https://github.com/Warhead500metalmonster/ppsspp-steam-public) — play PSP ad hoc multiplayer with your Steam friends, without port forwarding or a VPN. An unofficial fork of [PPSSPP](https://github.com/hrydgard/ppsspp) by Henrik Rydgård and contributors, in C++. In development. ([download](https://github.com/Warhead500metalmonster/ppsspp-steam-public/releases/latest))
 - [**discord-tts-bot**](https://github.com/Warhead500metalmonster/discord-tts-bot) — a Python text-to-speech bot for Discord.
 - Running and modding a **Project Zomboid** dedicated server for my friends.
 
